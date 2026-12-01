@@ -14,7 +14,7 @@ export default function HomePage() {
           />
          </div>
 
-         <a href="/parcours" className="header-link">
+         <a href="/parcours-1/ecran-1" className="header-link">
             Parcours
          </a>
       </header>
@@ -36,7 +36,7 @@ export default function HomePage() {
       </section>
 
       <section className="media-section">
-        <a href="/parcours" className="image-link">
+        <a href="/parcours-1/ecran-1" className="image-link">
           <img
             src="/image-parcours.jpg"
             alt="Accéder au parcours"
