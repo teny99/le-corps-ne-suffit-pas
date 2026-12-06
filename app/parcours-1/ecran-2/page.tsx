@@ -5,11 +5,11 @@ export default function Page() {
 
   // PARAMÈTRES DE L'ÉCRAN
 
-  const question = "Tu ne peux avoir mal qu’à ton corps ?";
+  const question = "Je viens de me cogner. Mais tu dois le savoir puisque tu es présentement en train d’avoir mal à mon corps. Mais où exactement ?";
 
-  const illustration = "/image1.gif";
+  const illustration = "/image1.webp";
 
-  const lienOui = "/parcours-1/ecran-2";
+  const lienOui = "/parcours-1/ecran-1b";
   const lienNon = "/parcours-1/ecran-3";
 
 
