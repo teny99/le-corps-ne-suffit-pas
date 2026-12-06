@@ -5,12 +5,12 @@ export default function Page() {
 
   // PARAMÈTRES DE L'ÉCRAN
 
-  const question = "Tu ne peux avoir mal qu’à ton corps ?";
+  const question = "Tu prétends que ton corps a des capacités biologiques uniques au monde ! Tu ne serais pas en train de te moquer de nous ?";
 
-  const illustration = "/image1.gif";
+  const illustration = "/image4.webp";
 
-  const lienOui = "/parcours-1/ecran-2";
-  const lienNon = "/parcours-1/ecran-3";
+  const lienOui = "/parcours-1/ecran-1";
+  const lienNon = "/parcours-1/ecran-1";
 
 
   return (
