@@ -5,12 +5,12 @@ export default function Page() {
 
   // PARAMÈTRES DE L'ÉCRAN
 
-  const question = "Tu ne peux avoir mal qu’à ton corps ?";
+  const question = "Tu trouves ça biologiquement possible que ton corps soit le seul au monde à pouvoir produire de la douleur ?";
 
-  const illustration = "/image1.gif";
+  const illustration = "/image1c.webp";
 
-  const lienOui = "/parcours-1/ecran-2";
-  const lienNon = "/parcours-1/ecran-3";
+  const lienOui = "/parcours-1/ecran-4";
+  const lienNon = "/parcours-1/ecran-1d";
 
 
   return (
