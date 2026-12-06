@@ -7,10 +7,10 @@ export default function Page() {
 
   const question = "Tu ne peux avoir mal qu’à ton corps ?";
 
-  const illustration = "/images/ecran-1.gif";
+  const illustration = "/image1.webp";
 
-  const lienOui = "/parcours-1/ecran-2";
-  const lienNon = "/parcours-1/ecran-3";
+  const lienOui = "/parcours-1/ecran-1b";
+  const lienNon = "/parcours-1/ecran-2";
 
 
   return (
