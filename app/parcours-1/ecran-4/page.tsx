@@ -26,7 +26,7 @@ export default function Page() {
 
         <div className="decouverte-bandeau">
           <Image
-            src="/images/bandeau.jpg"
+            src="/bandeau.jpg"
             alt="Le corps ne suffit pas"
             fill
             sizes="420px"
@@ -37,7 +37,7 @@ export default function Page() {
           href="/parcours-1/ecran-1"
           className="decouverte-navigation"
         >
-          Écran 1
+          Parcours
         </Link>
 
       </header>
