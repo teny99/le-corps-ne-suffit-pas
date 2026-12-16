@@ -371,3 +371,76 @@ a {
     font-size: 20px;
   }
 }
+
+
+
+/* ========================================= */
+/*           CORPS HUMAIN INTERACTIF         */
+/* ========================================= */
+
+.corps-section {
+  text-align: center;
+  margin: 0 auto;
+}
+
+.corps-question {
+  font-size: clamp(22px, 3vw, 30px);
+  font-weight: bold;
+  margin: 25px auto;
+}
+
+.corps-interactif {
+  position: relative;
+  width: 100%;
+  max-width: 800px;
+  margin: 20px auto;
+}
+
+.corps-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* ZONES CLIQUABLES */
+
+.zone-corps {
+  position: absolute;
+  width: clamp(44px, 7%, 56px);
+  aspect-ratio: 1 / 1;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: rgba(255, 0, 0, 0.20);
+  border: 2px solid #ff0000;
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.7);
+  cursor: pointer;
+  animation: pulsation-corps 2s infinite;
+  transition: background 0.2s;
+}
+
+.zone-corps:hover,
+.zone-corps:focus-visible {
+  background: rgba(255, 0, 0, 0.65);
+  animation: none;
+  box-shadow: 0 0 30px red;
+  outline: 2px solid #b00000;
+  outline-offset: 3px;
+}
+
+/* PULSATION LUMINEUSE */
+
+@keyframes pulsation-corps {
+  0%, 100% {
+    box-shadow: 0 0 5px rgba(255, 0, 0, 0.4);
+  }
+
+  50% {
+    box-shadow: 0 0 25px rgba(255, 0, 0, 0.9);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .zone-corps {
+    animation: none;
+  }
+}
