@@ -10,8 +10,8 @@ export default function Page() {
   const illustration = "/corps.webp";
 
   const zones = [
-    { nom: "Cerveau", top: "6%", left: "49.7%" },
-    { nom: "Cœur", top: "27%", left: "52%" },
+    { nom: "Tête", top: "6%", left: "49.7%" },
+    { nom: "Ventre", top: "35%", left: "50%" },
     { nom: "Main", top: "50.5%", left: "38.3%" },
     { nom: "Genou", top: "66.5%", left: "53.6%" },
   ];
