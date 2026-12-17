@@ -9,9 +9,7 @@ export default function Page() {
 
   const illustration = "/image1d.webp";
 
-  const lienOui = "/parcours-1/ecran-1";
-  const lienNon = "/parcours-1/ecran-1";
-
+ 
 
   return (
     <main className="decouverte-page">
@@ -63,25 +61,6 @@ export default function Page() {
       </div>
 
 
-      {/* BOUTONS DE RÉPONSE */}
-
-      <div className="decouverte-reponses">
-
-        <Link
-          href={lienOui}
-          className="decouverte-bouton decouverte-oui"
-        >
-          OUI
-        </Link>
-
-        <Link
-          href={lienNon}
-          className="decouverte-bouton decouverte-non"
-        >
-          NON
-        </Link>
-
-      </div>
 
     </main>
   );
