@@ -5,12 +5,12 @@ export default function Page() {
 
   // PARAMÈTRES DE L'ÉCRAN
 
-  const question = "Tu prétends que ton corps a des capacités biologiques uniques au monde ! Tu ne serais pas en train de te moquer de nous ?";
+  const question = "Tu prétends que ton corps a des capacités biologiques uniques au monde ! Tu ne serais pas en train de te moquer du monde ?";
 
   const illustration = "/image4.webp";
 
   const lienOui = "/parcours-1/ecran-1";
-  const lienNon = "/parcours-1/ecran-1";
+ 
 
 
   return (
@@ -72,14 +72,7 @@ export default function Page() {
           className="decouverte-bouton decouverte-oui"
         >
           OUI
-        </Link>
-
-        <Link
-          href={lienNon}
-          className="decouverte-bouton decouverte-non"
-        >
-          NON
-        </Link>
+        </Link>        
 
       </div>
 
